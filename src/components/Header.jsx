@@ -72,8 +72,8 @@ export default function Header({ onOpenResume }) {
             aria-label="Theme audio volume"
             title={
               audioState.needsInteraction
-                ? 'Theme Audio Ready — Click anywhere or tap LOW / HIGH'
-                : `Theme Audio: ${audioState.level.toUpperCase()}`
+                ? 'Theme Song Ready (Dark Synthwave by Alexi Action) — Click LOW / HIGH to play'
+                : `Theme Song: ${audioState.level.toUpperCase()} — I Am a Robot (Alexi Action)`
             }
           >
             <span className="hidden sm:inline text-[9px] text-[#8a8d98] font-bold pl-1.5 pr-0.5">

@@ -219,6 +219,8 @@ export default function FooterCTA({ onOpenResume }) {
             <span>DESIGN.</span>
             <span>STRATEGY.</span>
             <span>IMPACT.</span>
+            <span className="text-[#8a8d98]">//</span>
+            <span className="text-[#8a8d98]">AUDIO: ALEXI ACTION (CC BY 3.0)</span>
           </div>
 
           <div className="flex items-center space-x-3 text-[#eae7dd]">
